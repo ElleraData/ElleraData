@@ -32,6 +32,7 @@ I'm currently developing my skills in technical troubleshooting, API analysis, a
 - Reqable
 - PortSwigger Web Security Academy
 - Hacker101 CTF
+- Burp Site
 
 **Development & Technical**
 - Python (Basic)
